@@ -1,0 +1,43 @@
+<Application x:Class="QuickCore.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+  <Application.Resources>
+    <SolidColorBrush x:Key="BackgroundBrush" Color="#09080F"/>
+    <SolidColorBrush x:Key="PanelBrush" Color="#15121F"/>
+    <SolidColorBrush x:Key="PanelLightBrush" Color="#201A2D"/>
+    <SolidColorBrush x:Key="AccentBrush" Color="#B56BFF"/>
+    <SolidColorBrush x:Key="TextBrush" Color="#F5F0FC"/>
+    <SolidColorBrush x:Key="MutedBrush" Color="#9A91A8"/>
+    <Style TargetType="Button">
+      <Setter Property="Foreground" Value="{StaticResource TextBrush}"/>
+      <Setter Property="Background" Value="#292136"/>
+      <Setter Property="BorderBrush" Value="#443354"/>
+      <Setter Property="BorderThickness" Value="1"/>
+      <Setter Property="Padding" Value="14,9"/>
+      <Setter Property="Cursor" Value="Hand"/>
+      <Setter Property="FontSize" Value="13"/>
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="Button">
+            <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="10" Padding="{TemplateBinding Padding}">
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsMouseOver" Value="True"><Setter Property="Background" Value="#39264D"/></Trigger>
+              <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value="0.45"/></Trigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+    <Style TargetType="TextBox">
+      <Setter Property="Foreground" Value="{StaticResource TextBrush}"/>
+      <Setter Property="Background" Value="#100D18"/>
+      <Setter Property="BorderBrush" Value="#40304F"/>
+      <Setter Property="CaretBrush" Value="#D6A9FF"/>
+      <Setter Property="Padding" Value="12,10"/>
+      <Setter Property="FontSize" Value="14"/>
+    </Style>
+  </Application.Resources>
+</Application>
