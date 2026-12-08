@@ -17,9 +17,9 @@
         <StackPanel DockPanel.Dock="Top">
           <StackPanel Orientation="Horizontal" Margin="4,8,0,34">
             <Border Width="34" Height="34" CornerRadius="11" Background="#63358C"><TextBlock Text="Q" FontSize="21" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/></Border>
-            <StackPanel Margin="10,0,0,0" VerticalAlignment="Center"><TextBlock Text="QuickCore" FontSize="18" FontWeight="SemiBold"/><TextBlock Text="AUTOMATION STUDIO" FontSize="9" Foreground="#A99BB8" CharacterSpacing="1.4"/></StackPanel>
+            <StackPanel Margin="10,0,0,0" VerticalAlignment="Center"><TextBlock Text="QuickCore" FontSize="18" FontWeight="SemiBold"/><TextBlock Text="AUTOMATION STUDIO" FontSize="9" Foreground="#A99BB8"/></StackPanel>
           </StackPanel>
-          <TextBlock Text="WORKSPACE" Foreground="#81778D" FontSize="10" Margin="8,0,0,12" CharacterSpacing="1.5"/>
+          <TextBlock Text="WORKSPACE" Foreground="#81778D" FontSize="10" Margin="8,0,0,12"/>
           <Button Content="◈   Overview" HorizontalContentAlignment="Left" Margin="0,0,0,7" Click="ShowDashboard"/>
           <Button Content="⌘   Command Center" HorizontalContentAlignment="Left" Margin="0,0,0,7" Click="FocusCommand"/>
           <Button Content="◇   FlowBuilder" HorizontalContentAlignment="Left" Margin="0,0,0,7" Click="ShowFlow"/>
@@ -40,7 +40,7 @@
       <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
       <Grid Grid.Row="0" Margin="0,0,0,22">
         <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
-        <StackPanel><TextBlock x:Name="PageEyebrow" Text="AUTOMATION CENTER" Foreground="#B98AE5" FontSize="10" CharacterSpacing="2"/><TextBlock x:Name="PageTitle" Text="Good evening" FontSize="29" FontWeight="SemiBold" Margin="0,5,0,0"/><TextBlock Text="Your workspace for commands, workflows and connected tools." Foreground="#9A91A8" Margin="0,5,0,0"/></StackPanel>
+        <StackPanel><TextBlock x:Name="PageEyebrow" Text="AUTOMATION CENTER" Foreground="#B98AE5" FontSize="10"/><TextBlock x:Name="PageTitle" Text="Good evening" FontSize="29" FontWeight="SemiBold" Margin="0,5,0,0"/><TextBlock Text="Your workspace for commands, workflows and connected tools." Foreground="#9A91A8" Margin="0,5,0,0"/></StackPanel>
         <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center"><Border Background="#1B1525" BorderBrush="#3A2B49" BorderThickness="1" CornerRadius="20" Padding="12,8"><TextBlock Text="●  Local mode" Foreground="#9BE2BA" FontSize="11"/></Border><Button Content="Open floating panel" Margin="10,0,0,0" Click="ToggleFloating"/></StackPanel>
       </Grid>
 
@@ -49,7 +49,7 @@
           <StackPanel>
             <Border Background="#22192E" BorderBrush="#55366F" BorderThickness="1" CornerRadius="16" Padding="20" Margin="0,0,0,17">
               <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
-                <StackPanel><TextBlock Text="COMMAND CENTER" Foreground="#C49BEA" FontSize="10" CharacterSpacing="1.5"/><TextBlock Text="What would you like to do?" FontSize="21" FontWeight="SemiBold" Margin="0,7,0,12"/>
+                <StackPanel><TextBlock Text="COMMAND CENTER" Foreground="#C49BEA" FontSize="10"/><TextBlock Text="What would you like to do?" FontSize="21" FontWeight="SemiBold" Margin="0,7,0,12"/>
                   <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions><TextBox x:Name="CommandInput" Height="43" VerticalContentAlignment="Center" ToolTip="Try: open notepad, time, help" KeyDown="CommandKeyDown"/><Button Grid.Column="1" Content="Run command  →" Background="#7544A0" BorderBrush="#A66DDA" Margin="9,0,0,0" Click="RunCommand"/></Grid>
                   <TextBlock x:Name="CommandResult" Text="Try “help” to see available commands." Foreground="#B7A9C5" FontSize="11" Margin="2,9,0,0"/>
                 </StackPanel>
@@ -77,7 +77,7 @@
 
         <Grid x:Name="FlowView" Visibility="Collapsed">
           <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
-          <DockPanel Margin="0,0,0,14"><StackPanel><TextBlock Text="VISUAL AUTOMATION" Foreground="#B98AE5" FontSize="10" CharacterSpacing="1.5"/><TextBlock Text="FlowBuilder" FontSize="25" FontWeight="SemiBold"/></StackPanel><Button DockPanel.Dock="Right" Content="▶  Run demo workflow" Background="#7544A0" Click="RunDemo"/></DockPanel>
+          <DockPanel Margin="0,0,0,14"><StackPanel><TextBlock Text="VISUAL AUTOMATION" Foreground="#B98AE5" FontSize="10"/><TextBlock Text="FlowBuilder" FontSize="25" FontWeight="SemiBold"/></StackPanel><Button DockPanel.Dock="Right" Content="▶  Run demo workflow" Background="#7544A0" Click="RunDemo"/></DockPanel>
           <Border Grid.Row="1" Background="#100D18" BorderBrush="#392B49" BorderThickness="1" CornerRadius="15" ClipToBounds="True">
             <Grid>
               <Canvas IsHitTestVisible="False" Opacity="0.35"><Canvas.Background><DrawingBrush TileMode="Tile" Viewport="0,0,28,28" ViewportUnits="Absolute"><DrawingBrush.Drawing><GeometryDrawing Brush="#766783"><GeometryDrawing.Geometry><EllipseGeometry Center="2,2" RadiusX="1" RadiusY="1"/></GeometryDrawing.Geometry></GeometryDrawing></DrawingBrush.Drawing></DrawingBrush></Canvas.Background></Canvas>
