@@ -4,6 +4,9 @@
              StartupUri="MainWindow.xaml">
   <Application.Resources>
     <SolidColorBrush x:Key="BackgroundBrush" Color="#09080F"/>
+    <SolidColorBrush x:Key="GlassBrush" Color="#AA211A32"/>
+    <SolidColorBrush x:Key="GlassStrongBrush" Color="#D0181422"/>
+    <SolidColorBrush x:Key="GlassStrokeBrush" Color="#66E6D5FF"/>
     <SolidColorBrush x:Key="PanelBrush" Color="#15121F"/>
     <SolidColorBrush x:Key="PanelLightBrush" Color="#201A2D"/>
     <SolidColorBrush x:Key="AccentBrush" Color="#B56BFF"/>
@@ -11,8 +14,8 @@
     <SolidColorBrush x:Key="MutedBrush" Color="#9A91A8"/>
     <Style TargetType="Button">
       <Setter Property="Foreground" Value="{StaticResource TextBrush}"/>
-      <Setter Property="Background" Value="#292136"/>
-      <Setter Property="BorderBrush" Value="#443354"/>
+      <Setter Property="Background" Value="#78352A49"/>
+      <Setter Property="BorderBrush" Value="#667F65A0"/>
       <Setter Property="BorderThickness" Value="1"/>
       <Setter Property="Padding" Value="14,9"/>
       <Setter Property="Cursor" Value="Hand"/>
@@ -20,11 +23,12 @@
       <Setter Property="Template">
         <Setter.Value>
           <ControlTemplate TargetType="Button">
-            <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="10" Padding="{TemplateBinding Padding}">
+            <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="14" Padding="{TemplateBinding Padding}">
+              <Border.Effect><DropShadowEffect BlurRadius="18" ShadowDepth="2" Opacity="0.18" Color="#B68BFF"/></Border.Effect>
               <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
             </Border>
             <ControlTemplate.Triggers>
-              <Trigger Property="IsMouseOver" Value="True"><Setter Property="Background" Value="#39264D"/></Trigger>
+              <Trigger Property="IsMouseOver" Value="True"><Setter Property="Background" Value="#A64A3564"/></Trigger>
               <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value="0.45"/></Trigger>
             </ControlTemplate.Triggers>
           </ControlTemplate>
