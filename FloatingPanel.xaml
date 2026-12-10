@@ -4,7 +4,7 @@
         Title="QuickCore Mini" Width="390" Height="170" WindowStyle="None" ResizeMode="NoResize"
         AllowsTransparency="True" Background="Transparent" Topmost="True" ShowInTaskbar="False"
         WindowStartupLocation="CenterOwner">
-  <Border Background="#F015111E" BorderBrush="#805F4780" BorderThickness="1" CornerRadius="20" Padding="16">
+  <Border Background="#C91E172B" BorderBrush="#A8E6D5FF" BorderThickness="1" CornerRadius="24" Padding="17"><Border.Effect><DropShadowEffect BlurRadius="28" ShadowDepth="4" Opacity="0.35" Color="#A96DDB"/></Border.Effect>
     <Grid><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
       <DockPanel MouseLeftButtonDown="DragWindow"><TextBlock Text="◈  QuickCore" FontWeight="SemiBold" Foreground="#F5F0FC"/><Button DockPanel.Dock="Right" Content="×" Padding="7,2" Click="ClosePanel"/></DockPanel>
       <TextBox x:Name="MiniInput" Grid.Row="1" Margin="0,13,0,8" VerticalContentAlignment="Center" ToolTip="Type a command and press Enter" KeyDown="InputKeyDown"/>
