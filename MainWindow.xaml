@@ -31,7 +31,7 @@
             <StackPanel><TextBlock Text="LOCAL ENGINE" FontSize="10" Foreground="#A99BB8"/><TextBlock Text="● Ready" Foreground="#8BE0B2" Margin="0,7,0,0"/><TextBlock Text="Commands run on this PC" FontSize="10" Foreground="#81778D" TextWrapping="Wrap"/></StackPanel>
           </Border>
           <Button Content="⚙   Settings" HorizontalContentAlignment="Left" Click="ShowSettings"/>
-          <TextBlock Text="QUICKCORE 0.1.0" Foreground="#665D70" FontSize="10" Margin="8,14,0,2"/>
+          <TextBlock Text="QUICKCORE 0.2.0" Foreground="#665D70" FontSize="10" Margin="8,14,0,2"/>
         </StackPanel>
       </DockPanel>
     </Border>
@@ -60,7 +60,7 @@
               <Border Background="#70251C35" BorderBrush="#55DCCBFA" BorderThickness="1" CornerRadius="13" Padding="15" Margin="0,0,10,0"><StackPanel><TextBlock Text="AUTOMATIONS" Foreground="#9A91A8" FontSize="10"/><TextBlock Text="01" FontSize="27" Margin="0,7,0,0"/><TextBlock Text="Local workflows" Foreground="#81778D" FontSize="10"/></StackPanel></Border>
               <Border Background="#171320" BorderBrush="#30263D" BorderThickness="1" CornerRadius="13" Padding="15" Margin="0,0,10,0"><StackPanel><TextBlock Text="COMMANDS" Foreground="#9A91A8" FontSize="10"/><TextBlock x:Name="CommandCount" Text="00" FontSize="27" Margin="0,7,0,0"/><TextBlock Text="This session" Foreground="#81778D" FontSize="10"/></StackPanel></Border>
               <Border Background="#171320" BorderBrush="#30263D" BorderThickness="1" CornerRadius="13" Padding="15" Margin="0,0,10,0"><StackPanel><TextBlock Text="ENGINE" Foreground="#9A91A8" FontSize="10"/><TextBlock Text="Ready" FontSize="27" Margin="0,7,0,0"/><TextBlock Text="Local execution" Foreground="#81778D" FontSize="10"/></StackPanel></Border>
-              <Border Background="#171320" BorderBrush="#30263D" BorderThickness="1" CornerRadius="13" Padding="15"><StackPanel><TextBlock Text="VERSION" Foreground="#9A91A8" FontSize="10"/><TextBlock Text="0.1.0" FontSize="27" Margin="0,7,0,0"/><TextBlock Text="Preview build" Foreground="#81778D" FontSize="10"/></StackPanel></Border>
+              <Border Background="#171320" BorderBrush="#30263D" BorderThickness="1" CornerRadius="13" Padding="15"><StackPanel><TextBlock Text="VERSION" Foreground="#9A91A8" FontSize="10"/><TextBlock Text="0.2.0" FontSize="27" Margin="0,7,0,0"/><TextBlock Text="Liquid Glass preview" Foreground="#81778D" FontSize="10"/></StackPanel></Border>
             </UniformGrid>
             <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="1.25*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
               <Border Background="#7820182D" BorderBrush="#55DCCBFA" BorderThickness="1" CornerRadius="14" Padding="17" Margin="0,0,12,0">
